@@ -54,6 +54,11 @@ const isJpeg = poster.length > 3 && poster[0] === 0xff && poster[1] === 0xd8 && 
 if (!isPng && !isJpeg) refuse("poster is neither a PNG nor a JPEG image");
 
 if (isPng) {
+  // A whole PNG ends with the IEND chunk: length 0, type "IEND", its CRC.
+  // A truncated copy keeps the magic bytes but loses this trailer.
+  const trailer = poster.subarray(poster.length - 12);
+  const iend = Buffer.from([0x00, 0x00, 0x00, 0x00, 0x49, 0x45, 0x4e, 0x44, 0xae, 0x42, 0x60, 0x82]);
+  if (!trailer.equals(iend)) refuse("poster is a truncated PNG (missing IEND trailer)");
   // PNG IHDR: width and height are big-endian uint32 at offsets 16 and 20.
   const width = poster.readUInt32BE(16);
   const height = poster.readUInt32BE(20);
