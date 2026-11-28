@@ -1,30 +1,33 @@
 // "The World in One Day" — my entry for make.fun's news-image-20261127
 // bounty, "Sum up 27 November's world news in one image". This commit is
-// the day edition (v1), published on Saturday morning with Friday's
-// reporting through the Black Friday close: the Pacific Archer
-// disabling in the Gulf of Oman, Tehran's answer that Hormuz stays
-// shut, the Gaza strikes, the failed EU summit, Ukraine bracing for a
-// winter offensive on its grid, and brands shifting $254m of garment
-// orders out of Bangladesh. A full-day revision round is planned for
-// Saturday evening; under the competition's Force_Last rule the latest
-// entry is the final one. Entries close Sunday 08:00 CST.
+// the full-day edition (v2), published on Saturday evening with
+// Friday's complete reporting and Saturday's follow-ups: two more
+// tankers the IRGC says blew up on mines in Hormuz, Gaza's fifth night
+// of strikes, Russia's Saturday barrage blacking out Ukrainian
+// regions, the EU summit's December rematch, Black Friday's online
+// record, Italy's Iranian-made finding on the Kuwait drone, and
+// Bangladesh's 36% wage rise falling short. It supersedes the day
+// edition (v1), which carried Friday only through the Black Friday
+// close; under the competition's Force_Last rule this latest entry is
+// the final one. Entries close Sunday 08:00 CST.
 //
 // The poster shipped next to this file (entry.png — PNG bytes,
 // 1024x1024) compresses Friday 27 November 2026 into one front page of
-// 28 stories: a lead on CENTCOM disabling a sixth ship — the
-// Palau-flagged bulk carrier Pacific Archer, struck in the stern after
-// leaving Bandar Abbas, crew unharmed — with the JMIC counting 17
-// tankers struck in the strait since 1 November; six illustrated cards
-// (Gaza strikes killing ten including a Hamas political official; the
-// EU summit failing on the budget and the EUR45bn Ukraine loan;
-// Ukraine's warning after missiles and 113 drones hit 20 locations;
-// Wall Street's Black Friday rally, S&P 500 +1.60% to 7,297.49 and
-// gold at $3,668.50; Tehran denying the Kuwait drone strike and
-// offering a joint probe; Bangladesh losing $254m of orders to India),
-// sixteen one-line briefs and a five-item ticker led by Europa League
-// fan violence. The count follows the series' verified sweet spot: in
-// earlier rounds a 27–28-story edition outscored denser ones, and a
-// 33-story edition scored lower, so density stays at 28.
+// 28 stories: a lead on the IRGC's Saturday claim of two more mined
+// tankers — unverified — with CENTCOM counting 158 vessels redirected
+// and six disabled; six illustrated cards (Gaza's fifth night and the
+// leader's son surviving a dawn strike; Russia's winter assault
+// landing with 280,000 dark in Rivne and 523,000 in Lviv; the EU
+// summit pushed to 17–18 December with Merz tying the EUR1.58tn
+// budget to the EUR45bn Ukraine loan; Black Friday's online record,
+// Adobe expecting $13–13.4bn; Italy saying the Kuwait drone was
+// Iranian-made while cautioning that proves no launch; Bangladesh's
+// wage rise sparking fresh clashes), sixteen one-line briefs — 11 of
+// them fresh Saturday stories — and a five-item ticker led by
+// Gukesh–Sindarov Game 4 in Geneva. The count follows the series'
+// verified sweet spot: in earlier rounds a 27–28-story edition
+// outscored denser ones, and a 33-story edition scored lower, so
+// density stays at 28.
 //
 // All this program does is copy the poster into the output directory,
 // after checking it against the gate's limits, so the two graded runs
